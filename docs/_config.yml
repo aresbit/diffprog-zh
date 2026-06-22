@@ -1,0 +1,8 @@
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+
+title: 可微编程导论 · 中译扩写版
+description: An Introduction to Differentiable Programming — Chinese Translation with Detailed Mathematical Derivations
+theme: jekyll-theme-cayman
